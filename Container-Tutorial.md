@@ -7,7 +7,7 @@
 
 3. Install Remote Development Extension Pack
 
-       ![](https://github.com/AAbouseada/Docker-Containers/blob/89ad45e5077189940a3860939a12852d76ff2aa3/Tutorial%20Gifs/remote%20development%20.gif)
+    ![](https://github.com/AAbouseada/Docker-Containers/blob/89ad45e5077189940a3860939a12852d76ff2aa3/Tutorial%20Gifs/remote%20development%20.gif)
 
 4. To download the gradle image, open a Terminal/Powershell and type:
 
@@ -36,9 +36,11 @@
     ![](https://github.com/AAbouseada/Docker-Containers/blob/89ad45e5077189940a3860939a12852d76ff2aa3/Tutorial%20Gifs/workspace2.gif)
 
 Testing out the persistent volume:
+
 ![](https://github.com/AAbouseada/Docker-Containers/blob/89ad45e5077189940a3860939a12852d76ff2aa3/Tutorial%20Gifs/persistent%20volume.gif)
 
 Testing out python and java:
+
 ![](https://github.com/AAbouseada/Docker-Containers/blob/89ad45e5077189940a3860939a12852d76ff2aa3/Tutorial%20Gifs/python2.gif)
 ![](https://github.com/AAbouseada/Docker-Containers/blob/89ad45e5077189940a3860939a12852d76ff2aa3/Tutorial%20Gifs/java2.gif)
 
